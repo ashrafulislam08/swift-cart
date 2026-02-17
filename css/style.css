@@ -1,0 +1,29 @@
+* {
+    font-family: "Roboto", sans-serif;
+}
+
+.banner {
+    background-image: url("../assets/banner-image.png");
+    position: relative;
+    z-index: 0;
+}
+
+.banner::before {
+    position: absolute;
+    left: 0;
+    top: 0;
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: #0000ff30;
+    z-index: 0;
+}
+
+.active  {
+    background-color: #6363c7;
+    color: white;
+}
+
+#product-categories  button {
+    text-transform: capitalize;
+}
